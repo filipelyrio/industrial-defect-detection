@@ -1,0 +1,35 @@
+[project]
+name = "defect-vision"
+version = "0.1.0"
+description = "Controlled industrial steel surface defect inspection: PyTorch CNN baseline vs. YOLO + OpenCV ablation on NEU-DET."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.34",
+    "python-multipart>=0.0.12",
+    "numpy>=2.0",
+    "opencv-python-headless>=4.10",
+    "scikit-learn>=1.5",
+    "torch>=2.5",
+    "ultralytics>=8.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.11",
+    "httpx>=0.28",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/defect_vision"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
