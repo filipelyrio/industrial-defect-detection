@@ -1,12 +1,13 @@
 # Industrial Surface Defect Inspection Pipeline
 
 [![Defect vision CI](https://github.com/filipelyrio/industrial-defect-detection/actions/workflows/ci.yml/badge.svg)](https://github.com/filipelyrio/industrial-defect-detection/actions/workflows/ci.yml)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/filipelyrio/industrial-defect-detection/blob/main/notebooks/colab_neu_det_eval.ipynb)
 
 **Study / Research Exploration (PyTorch)** · Controlled computer vision evaluation on **NEU-DET** (hot-rolled steel surface defects)
 
 This repository implements an end-to-end, leakage-checked industrial inspection pipeline comparing a **PyTorch CNN classification baseline** (*Study / Research Exploration*) against **Ultralytics YOLO object detection**, paired with a controlled **OpenCV CLAHE preprocessing ablation** and a **FastAPI inference service**.
 
-[Experimental protocol](reports/protocol.md) · [Data provenance & license](DATA_LICENSE.md) · [Configuration](configs/experiment.toml)
+[Experimental protocol](reports/protocol.md) · [Data provenance & license](DATA_LICENSE.md) · [Configuration](configs/experiment.toml) · [Colab GPU Notebook](notebooks/colab_neu_det_eval.ipynb)
 
 ---
 
@@ -20,6 +21,7 @@ make evaluate
 make serve
 ```
 
+- **No local GPU?** Launch [`notebooks/colab_neu_det_eval.ipynb`](https://colab.research.google.com/github/filipelyrio/industrial-defect-detection/blob/main/notebooks/colab_neu_det_eval.ipynb) on a free Google Colab T4 GPU to run all four controlled ablations (`raw` vs. `clahe` × PyTorch `DefectCNN` and `yolo11n`) and generate copy-paste-ready Markdown result tables.
 - Run `make test` for offline lint (`ruff`), formatting checks, and synthetic-data unit tests (`pytest`) with no dataset download required.
 - Open `http://127.0.0.1:8000/docs` after `make serve` to inspect `/health` and `/predict`.
 
