@@ -7,7 +7,7 @@
 
 This repository implements an end-to-end, leakage-checked industrial inspection pipeline comparing a **PyTorch CNN classification baseline** (*Study / Research Exploration*) against **Ultralytics YOLO object detection**, paired with a controlled **OpenCV CLAHE preprocessing ablation** and a **FastAPI inference service**.
 
-[Experimental protocol](reports/protocol.md) · [Data provenance & license](DATA_LICENSE.md) · [Configuration](configs/experiment.toml) · [Colab GPU Notebook](notebooks/colab_neu_det_eval.ipynb)
+[Experimental protocol](reports/protocol.md) · [Data provenance & license](DATA_LICENSE.md) · [Configuration](configs/experiment.toml) · [Study Notebook](notebooks/01_industrial_cv_walkthrough.ipynb) · [Colab GPU Notebook](notebooks/colab_neu_det_eval.ipynb)
 
 ---
 
